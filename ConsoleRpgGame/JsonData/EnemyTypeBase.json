@@ -1,0 +1,6 @@
+{
+    "goblin" : {"name" : "Goblin", "hp" : 6, "attack" : 11, "defense" : 3, "speed" : 7, "skill" : ["stab", "pickpocket"]},
+    "orc" : {"name" : "Orc", "hp" : 12, "attack" : 15, "defense" : 5, "speed" : 4, "skill" : ["smash", "roar"]},
+    "wolf" : {"name" : "Wolf", "hp" : 8, "attack" : 10, "defense" : 4, "speed" : 9, "skill" : ["bite", "howl"]}
+
+}

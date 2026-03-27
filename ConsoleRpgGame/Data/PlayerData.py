@@ -9,7 +9,7 @@ class Player:
         self.crit_chance = 5
         self.crit_damage = 150
         self.level = 0
-        self.exp = 0
+        self.exp = 100
         self.req = 0
         self.skill = {}
         self.inv = {}
