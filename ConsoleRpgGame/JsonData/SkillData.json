@@ -1,0 +1,81 @@
+{
+    "Slash" : {
+        "Name" : "Slash",
+        "Damage" : 10,
+        "Cooldown" : 1,
+        "ManaCost" : 5,
+        "Target" : "AOE",
+        "Type" : "Physical",
+        "Effect" : null
+    },
+
+    "Fireball" : {
+        "Name" : "Fireball",
+        "Damage" : 20,
+        "Cooldown" : 2,
+        "ManaCost" : 15,
+        "Target" : "SingleTarget",
+        "Type" : "Magical",
+        "Effect" : null
+    },
+
+    "Stab" : {
+        "Name" : "Stab",
+        "Damage" : 8,
+        "Cooldown" : 1,
+        "ManaCost" : 3,
+        "Target" : "SingleTarget",
+        "Type" : "Physical",
+        "Effect" : null
+    },
+
+    "Pickpocket" : {
+        "Name" : "Pickpocket",
+        "Damage" : 0,
+        "Cooldown" : 3,
+        "ManaCost" : 0,
+        "Target" : "SingleTarget",
+        "Type" : "Debuff",
+        "Effect" : "LooseGold"
+    },
+
+    "Smash" : {
+        "Name" : "Smash",
+        "Damage" : 12,
+        "Cooldown" : 2,
+        "ManaCost" : 5,
+        "Target" : "AOE",
+        "Type" : "Physical",
+        "Effect" : null
+    },
+
+    "Roar" : {
+        "Name" : "Roar",
+        "Damage" : 0,
+        "Cooldown" : 3,
+        "ManaCost" : 0,
+        "Target" : "Self",
+        "Type" : "Buff",
+        "Effect" : "Berserk"
+    },
+
+    "Bite" : {
+        "Name" : "Bite",
+        "Damage" : 9,
+        "Cooldown" : 1,
+        "ManaCost" : 4,
+        "Target" : "SingleTarget",
+        "Type" : "Physical",
+        "Effect" : null
+    },
+
+    "Howl" : {
+        "Name" : "Howl",
+        "Damage" : 0,
+        "Cooldown" : 3,
+        "ManaCost" : 0,
+        "Target" : "AOE",
+        "Type" : "Debuff",
+        "Effect" : "Fear"
+    }
+}

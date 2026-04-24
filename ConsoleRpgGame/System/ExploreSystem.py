@@ -3,15 +3,19 @@ from System.RNGSystem import RNG
 
 class Explore:
     @staticmethod
-    def found_enemy():
-        foundEnemy = DataManager.loadedData["EnemyTypeBase"][RNG.RNGCalculation(DataManager.loadedData["EnemyFoundTable"])]
-        return {
+    def found_enemy(currentFloor):
+        result = {
             "status" : "foundEnemy",
-            "enemy" : foundEnemy
+            "enemy" : [],
                 }
+        foundEnemyType = DataManager.loadedData["EnemyTypeBase"][RNG.RNGCalculation(DataManager.loadedData["EnemyFoundTable"][str(currentFloor)])]
+        foundHowMuch = RNG.RandomNumInRange(1, DataManager.loadedData["TowerFloorFoundableEnemyQuantity"][str(currentFloor)])
+        for i in range(0, foundHowMuch): #แก้ไขในไฟล์json โดยจำนวนที่เจอได้มากสุดในชั้นนั้นๆ + 1
+            result["enemy"].append(foundEnemyType)
+        return result
     
     @staticmethod
-    def found_item():
+    def found_item(currentFloor):
         foundItem = RNG.RNGCalculation(DataManager.loadedData["ExploreLootTable"])
         print(f'You have found "{foundItem}"')
         return {
@@ -25,5 +29,5 @@ class Explore:
     def startExplore(playerData):
         print(f'{playerData.name} Starting Explore...')
         randomSituation = RNG.RandomNumInRange(0, len(Explore.situation))
-        exploreResult = Explore.situation[randomSituation]()
+        exploreResult = Explore.situation[randomSituation](playerData.current_floor)
         return exploreResult

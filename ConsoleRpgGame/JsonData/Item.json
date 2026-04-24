@@ -1,0 +1,26 @@
+{
+    "Minor Health Potion" : {
+        "Name" : "Minor Health Potion",
+        "Description" : "Restores a small amount of health (20%).",
+        "Tag" : "Consumable",
+        "Effect" : ["Heal", 0.2]
+    },
+    "Minor Mana Potion" : {
+        "Name" : "Minor Mana Potion",
+        "Description" : "Restores a small amount of mana (20%).",
+        "Tag" : "Consumable",
+        "Effect" : ["restoreMana", 0.2]
+    },
+    "Steel Ingot" : {
+        "Name" : "Steel Ingot",
+        "Description" : "A bar of steel, useful for crafting.",
+        "Tag" : "Material",
+        "Effect" : "None"
+    },
+    "Sword Handle" : {
+        "Name" : "Sword Handle",
+        "Description" : "A sturdy handle for a sword.",
+        "Tag" : "Material",
+        "Effect" : "None"
+    }
+}

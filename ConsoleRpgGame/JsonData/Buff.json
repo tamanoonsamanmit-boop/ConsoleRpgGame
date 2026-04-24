@@ -1,0 +1,56 @@
+{
+    "Defend" : {
+        "BuffName" : "Defend",
+        "Duration" : 1,
+        "Session" : "OverTime",
+        "Effect" : {
+            "DamageReduction" : 0.5
+        },
+        "Description" : "Reduces damage taken by 50% for 1 turn.",
+        "BuffType" : "DamageReduction"
+    },
+
+    "Berserk" : {
+        "BuffName" : "Berserk",
+        "Duration" : 2,
+        "Session" : "OverTime",
+        "Effect" : {
+            "DamageIncrease" : 0.5
+        },
+        "Description" : "Increases damage dealt by 50% for 2 turns.",
+        "BuffType" : "DamageIncrease"
+    },
+
+    "Heal" : {
+        "BuffName" : "Heal",
+        "Duration" : 1,
+        "Session" : "Instant",
+        "Effect" : {
+            "HealAmount" : 0.2
+        },
+        "Description" : "Heals the target for 20% of their maximum HP instantly.",
+        "BuffType" : "Heal"
+    },
+
+    "LooseGold" : {
+        "BuffName" : "LooseGold",
+        "Duration" : 1,
+        "Session" : "Instant",
+        "Effect" : {
+            "GoldLoss" : 0.1
+        },
+        "Description" : "Causes the target to lose 10% of their gold instantly.",
+        "BuffType" : "GoldLoss"
+    },
+
+    "Fear" : {
+        "BuffName" : "Fear",
+        "Duration" : 2,
+        "Session" : "OverTime",
+        "Effect" : {
+            "DefenseDecrease" : 0.3
+        },
+        "Description" : "Reduces the target's defense by 30% for 2 turns.",
+        "BuffType" : "DefenseDecrease"
+    }
+}

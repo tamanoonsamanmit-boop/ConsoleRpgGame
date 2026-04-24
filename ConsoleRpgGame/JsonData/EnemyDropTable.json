@@ -1,0 +1,14 @@
+{
+    "Goblin" : {
+        "AlwaysDrop" : ["30 Gold", "20 EXP"],
+        "ChangeDrops" : {"1 PieceOfCloth" : 50, "1 None" : 30, "2 PieceOfCloth" : 20}
+    },
+    "Wolf" : {
+        "AlwaysDrop" : ["20 Gold", "25 EXP"],
+        "ChangeDrops" : {"1 WolfPelt" : 40, "1 None" : 30, "2 WolfPelt" : 20}
+    },
+    "Orc" : {
+        "AlwaysDrop" : ["15 Gold", "30 EXP"],
+        "ChangeDrops" : {"1 Tusk" : 40, "1 None" : 20, "2 Tusk" : 15}
+    }
+}
