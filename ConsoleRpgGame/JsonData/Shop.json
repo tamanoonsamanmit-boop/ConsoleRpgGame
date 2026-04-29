@@ -1,10 +1,10 @@
 {
-    "ShopItemList1" : ["Minor Health Potion", "Minor Mana Potion", "Steel Ingot", "Sword Handle"],
+    "ShopItemList1" : ["Minor Health Potion", "Minor Mana Potion", "IronIngot", "Sword Handle"],
 
-    "ShopDescription" : {
+    "ItemPrice" : {
         "Minor Health Potion" : 15,
         "Minor Mana Potion" : 15,
-        "Steel Ingot" : 45,
+        "IronIngot" : 45,
         "Sword Handle" : 30
     }
 }

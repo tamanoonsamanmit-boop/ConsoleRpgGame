@@ -13,6 +13,6 @@ class DataManager:
                     data = json.load(f)
                     fileName = file.stem
                     DataManager.loadedData[fileName] = data
-                    print(f"Loaded {fileName}")
+
                 except Exception as e:
                     print(f"Error {file.name}: {e}")

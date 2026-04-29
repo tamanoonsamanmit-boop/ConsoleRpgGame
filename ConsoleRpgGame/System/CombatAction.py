@@ -44,11 +44,12 @@ class CombatAction:
 
     @staticmethod
     def Run(User, Target):
-        RunSuccessRNG = User.speed / Target.speed
-        RunFailRNG = Target.speed / User.speed
+        targetSpeed = sum(target.speed for target in Target)
+        RunSuccessRNG = User.speed / targetSpeed
+        RunFailRNG = targetSpeed / User.speed
         RNGTable = {
-            "Success" : RunSuccessRNG,
-            "Fail" : RunFailRNG
+            "Success" : round(RunSuccessRNG),
+            "Fail" : round(RunFailRNG)
         }
         result = RNG.RNGCalculation(RNGTable)
         if result == "Success":

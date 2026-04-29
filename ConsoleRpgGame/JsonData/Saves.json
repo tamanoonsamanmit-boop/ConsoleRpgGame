@@ -1,0 +1,134 @@
+{
+    "Test": {
+        "max_hp": 30,
+        "name": "Macus",
+        "attack": 12,
+        "magic_power": 1,
+        "max_mana": 20,
+        "defense": 13,
+        "crit_chance": 5,
+        "crit_damage": 150,
+        "speed": 7,
+        "level": 2,
+        "exp": 25,
+        "req": 0,
+        "skill": [
+            "Slash"
+        ],
+        "inv": {
+            "WolfPelt": {
+                "itemName": "Wolf Pelt",
+                "amount": 1,
+                "description": "The pelt of a wolf, can be used for crafting or as a basic material.",
+                "tag": "Material",
+                "effect": "None",
+                "interactable": false
+            }
+        },
+        "equiping": null,
+        "gold": 120,
+        "current_floor": 1,
+        "maximumUnlockedFloor": 1
+    },
+    "AutoSave": {
+        "max_hp": 40,
+        "name": "Macus",
+        "attack": 26,
+        "magic_power": 1,
+        "max_mana": 20,
+        "defense": 17,
+        "crit_chance": 5,
+        "crit_damage": 150,
+        "speed": 9,
+        "level": 4,
+        "exp": 177,
+        "req": 180,
+        "skill": [
+            "Slash"
+        ],
+        "inv": {
+            "PieceOfCloth": {
+                "itemName": "Piece of Cloth",
+                "amount": 6,
+                "description": "A piece of cloth, can be used for crafting or as a basic material.",
+                "tag": "Material",
+                "effect": "None",
+                "interactable": false
+            },
+            "IronIngot": {
+                "itemName": "IronIngot",
+                "amount": 2,
+                "description": "A bar of iron, useful for crafting.",
+                "tag": "Material",
+                "effect": "None",
+                "interactable": false
+            },
+            "Sword Handle": {
+                "itemName": "Sword Handle",
+                "amount": 1,
+                "description": "A sturdy handle for a sword.",
+                "tag": "Material",
+                "effect": "None",
+                "interactable": false
+            },
+            "Rock": {
+                "itemName": "Rock",
+                "amount": 10,
+                "description": "A small rock, can be used for crafting or as a basic weapon.",
+                "tag": "Material",
+                "effect": "None",
+                "interactable": false
+            },
+            "Decent Sword": {
+                "itemName": "Decent Sword",
+                "amount": 2,
+                "description": "A decent sword made of iron. It has a moderate attack power.",
+                "tag": "Weapon",
+                "effect": [
+                    "Attack",
+                    10
+                ],
+                "interactable": [
+                    true,
+                    "Equipable"
+                ]
+            },
+            "Iron Nuggets": {
+                "itemName": "Iron Nuggets",
+                "amount": 4,
+                "description": "Small pieces of iron, can be smelted into an ingot.",
+                "tag": "Material",
+                "effect": "None",
+                "interactable": false
+            },
+            "Tusk": {
+                "itemName": "Tusk",
+                "amount": 5,
+                "description": "A tusk from an orc, can be used for crafting or as a basic material.",
+                "tag": "Material",
+                "effect": "None",
+                "interactable": false
+            },
+            "Stick": {
+                "itemName": "Stick",
+                "amount": 13,
+                "description": "A simple stick, can be used for crafting or as a basic weapon.",
+                "tag": "Material",
+                "effect": "None",
+                "interactable": false
+            },
+            "WolfPelt": {
+                "itemName": "Wolf Pelt",
+                "amount": 3,
+                "description": "The pelt of a wolf, can be used for crafting or as a basic material.",
+                "tag": "Material",
+                "effect": "None",
+                "interactable": false
+            }
+        },
+        "equiping": "Decent Sword",
+        "gold": 405,
+        "current_floor": "1",
+        "maximumUnlockedFloor": 1
+    }
+}

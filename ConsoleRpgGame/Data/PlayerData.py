@@ -21,6 +21,7 @@ class Player:
             SkillInstance(DataManager.loadedData["SkillData"]["Slash"]),
             ]
         self.inv = {}
+        self.equiping = None
         self.gold = 100
         self.stolenGold = 0
         self.buff = {}

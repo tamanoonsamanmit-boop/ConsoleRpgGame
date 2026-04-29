@@ -12,7 +12,21 @@ class AddItem:
                 "amount" : amount,
                 "description" : itemData["Description"],
                 "tag" : itemData["Tag"],
-                "effect" : itemData["Effect"]
+                "effect" : itemData["Effect"],
+                "interactable" : itemData["interactable"]
                 }
 
-        print(playerInv)
+    @staticmethod
+    def checkEnoughItem(playerInv: object, itemList: list, amount: list) -> bool:
+        for idx, item in enumerate(itemList):
+            if not item in playerInv: return False
+            if playerInv[item]["amount"] < amount[idx]:
+                return False
+            
+        return True
+    @staticmethod
+    def deleteItem(playerInv: object, itemList: list, amount: list) -> None:
+        for idx, item in enumerate(itemList):
+            playerInv[item]["amount"] -= amount[idx]
+            if playerInv[item]["amount"] <= 0:
+                playerInv.pop(item)

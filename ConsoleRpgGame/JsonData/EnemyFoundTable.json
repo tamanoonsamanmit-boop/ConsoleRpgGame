@@ -2,6 +2,7 @@
     "1" : {
         "Goblin" : 30,
         "Wolf" : 30,
-        "Orc" : 20
+        "Orc" : 20,
+        "High Orc" : 5
     }
 }

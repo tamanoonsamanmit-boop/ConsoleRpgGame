@@ -22,7 +22,7 @@ class Combat:
     @staticmethod
     def select_skill(User, enemy_list):
         for i, en in enumerate(User.skill):
-            print(f"[{i + 1}] {en.name}")
+            print(f"[{i + 1}] {en.name} Cost : {en.mana_cost}")
 
         try:
             selected_skill = int(input("Select Skill Index: ")) - 1
@@ -77,7 +77,12 @@ class Combat:
 
                 target = result["Target"]
                 selected_skill = result["Skill"]
-                CombatAction.Skill(playerData, target, selected_skill)
+                if playerData.mana >= selected_skill.mana_cost:
+                    CombatAction.Skill(playerData, target, selected_skill)
+                    playerData.mana -= selected_skill.mana_cost
+                    print(f"{playerData.name} now remaining {playerData.mana} mana!")
+                else:
+                    continue
                 InvalidChoice = False
 
 
@@ -113,7 +118,6 @@ class Combat:
                 if len(enemy_list) == 0 or playerData.hp <= 0:
                     Combat.endBattle()
                     if playerData.hp <= 0:
-                        #ถ้าplayerตายให้ทำระบบโหลดเซฟที่เซฟไว้ล่าสุด
                         return "EnemyWin"
                     else:
                         return "PlayerWin"

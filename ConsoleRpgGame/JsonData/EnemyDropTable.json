@@ -10,5 +10,9 @@
     "Orc" : {
         "AlwaysDrop" : ["15 Gold", "30 EXP"],
         "ChangeDrops" : {"1 Tusk" : 40, "1 None" : 20, "2 Tusk" : 15}
+    },
+    "High Orc" : {
+        "AlwaysDrop" : ["50 Gold", "100 EXP"],
+        "ChangeDrops" : {"1 IronIngot" : 40, "1 None" : 20, "2 IronIngot" : 15}
     }
 }

@@ -1,6 +1,6 @@
 {
-    "Goblin" : {"name" : "Goblin", "hp" : 6, "attack" : 11, "defense" : 3, "speed" : 7, "magic_power" : 0, "mana" : 20, "skill" : ["Stab", "Pickpocket"]},
-    "Orc" : {"name" : "Orc", "hp" : 12, "attack" : 15, "defense" : 5, "speed" : 4, "magic_power" : 0, "mana" : 30, "skill" : ["Smash", "Roar"]},
-    "Wolf" : {"name" : "Wolf", "hp" : 8, "attack" : 10, "defense" : 4, "speed" : 9, "magic_power" : 0, "mana" : 15, "skill" : ["Bite", "Howl"]}
-
+    "Goblin" : {"name" : "Goblin","type" : "normalEnemy", "hp" : 6, "attack" : 11, "defense" : 3, "speed" : 7, "magic_power" : 0, "mana" : 20, "skill" : ["Stab", "Pickpocket"]},
+    "Orc" : {"name" : "Orc","type" : "normalEnemy", "hp" : 12, "attack" : 15, "defense" : 5, "speed" : 4, "magic_power" : 0, "mana" : 30, "skill" : ["Smash", "Roar"]},
+    "Wolf" : {"name" : "Wolf","type" : "normalEnemy", "hp" : 8, "attack" : 10, "defense" : 4, "speed" : 9, "magic_power" : 0, "mana" : 15, "skill" : ["Bite", "Howl"]},
+    "High Orc" : {"name" : "High Orc","type" : "Boss", "hp" : 26, "attack" : 25, "defense" : 13, "speed" : 10, "magic_power" : 0, "mana" : 50, "skill" : ["Smash", "Roar"]}
 }

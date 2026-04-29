@@ -1,26 +1,81 @@
 {
+    "itemCategory" : ["Weapon", "Material", "Consumable"],
+
     "Minor Health Potion" : {
         "Name" : "Minor Health Potion",
         "Description" : "Restores a small amount of health (20%).",
         "Tag" : "Consumable",
-        "Effect" : ["Heal", 0.2]
+        "Effect" : ["Heal", 0.2],
+        "interactable" : false
     },
     "Minor Mana Potion" : {
         "Name" : "Minor Mana Potion",
         "Description" : "Restores a small amount of mana (20%).",
         "Tag" : "Consumable",
-        "Effect" : ["restoreMana", 0.2]
+        "Effect" : ["restoreMana", 0.2],
+        "interactable" : false
     },
-    "Steel Ingot" : {
-        "Name" : "Steel Ingot",
-        "Description" : "A bar of steel, useful for crafting.",
+    "IronIngot" : {
+        "Name" : "IronIngot",
+        "Description" : "A bar of iron, useful for crafting.",
         "Tag" : "Material",
-        "Effect" : "None"
+        "Effect" : "None",
+        "interactable" : false
     },
     "Sword Handle" : {
         "Name" : "Sword Handle",
         "Description" : "A sturdy handle for a sword.",
         "Tag" : "Material",
-        "Effect" : "None"
+        "Effect" : "None",
+        "interactable" : false
+    },
+    "Stick" : {
+        "Name" : "Stick",
+        "Description" : "A simple stick, can be used for crafting or as a basic weapon.",
+        "Tag" : "Material",
+        "Effect" : "None",
+        "interactable" : false
+    },
+    "Rock" : {
+        "Name" : "Rock",
+        "Description" : "A small rock, can be used for crafting or as a basic weapon.",
+        "Tag" : "Material",
+        "Effect" : "None",
+        "interactable" : false
+    },
+    "Iron Nuggets" : {
+        "Name" : "Iron Nuggets",
+        "Description" : "Small pieces of iron, can be smelted into an ingot.",
+        "Tag" : "Material",
+        "Effect" : "None",
+        "interactable" : false
+    },
+    "PieceOfCloth" : {
+        "Name" : "Piece of Cloth",
+        "Description" : "A piece of cloth, can be used for crafting or as a basic material.",
+        "Tag" : "Material",
+        "Effect" : "None",
+        "interactable" : false
+    },
+    "WolfPelt" : {
+        "Name" : "Wolf Pelt",
+        "Description" : "The pelt of a wolf, can be used for crafting or as a basic material.",
+        "Tag" : "Material",
+        "Effect" : "None",
+        "interactable" : false
+    },
+    "Tusk" : {
+        "Name" : "Tusk",
+        "Description" : "A tusk from an orc, can be used for crafting or as a basic material.",
+        "Tag" : "Material",
+        "Effect" : "None",
+        "interactable" : false
+    },
+    "Decent Sword" : {
+        "Name" : "Decent Sword",
+        "Description" : "A decent sword made of iron. It has a moderate attack power.",
+        "Tag" : "Weapon",
+        "Effect" : ["Attack", 10],
+        "interactable" : [true, "Equipable"]
     }
 }

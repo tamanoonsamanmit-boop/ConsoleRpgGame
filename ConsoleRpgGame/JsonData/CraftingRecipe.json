@@ -1,0 +1,13 @@
+{
+    "Decent Sword" : {
+        "Name" : "Decent Sword",
+        "Description" : "A decent sword made of iron. It has a moderate attack power.",
+        "tag" : "Weapon",
+        "quantity" : 1,
+        "Attack" : 10,
+        "Recipe" : {
+            "IronIngot" : 2,
+            "Sword Handle" : 1
+        }
+    }
+}

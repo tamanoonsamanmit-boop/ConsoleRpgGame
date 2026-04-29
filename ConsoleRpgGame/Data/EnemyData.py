@@ -8,6 +8,7 @@ import math
 class Enemy:
     def __init__(self, enemyData, currentFloor):
         self.name = enemyData["name"]
+        self.type = enemyData["type"]
         self.max_hp = enemyData["hp"]
         self.hp = enemyData["hp"]
         self.defense = enemyData["defense"]
